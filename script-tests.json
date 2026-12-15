@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-14T16:31:57Z",
+  "generated": "2026-12-15T20:57:03Z",
   "scripts": {
     "detect-antivirus-definitions-outdated.ps1": {
       "path": "scripts/remediation/antivirus-definition-updates/detect-antivirus-definitions-outdated.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
           "guarded": false,
@@ -49,20 +49,20 @@
     "remediate-antivirus-definitions.ps1": {
       "path": "scripts/remediation/antivirus-definition-updates/remediate-antivirus-definitions.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
           "guarded": false,
@@ -94,20 +94,20 @@
     "detect-local-admin-drift.ps1": {
       "path": "scripts/remediation/local-admin-drift/detect-local-admin-drift.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
           "guarded": false,
@@ -139,20 +139,20 @@
     "remediate-local-admin-drift.ps1": {
       "path": "scripts/remediation/local-admin-drift/remediate-local-admin-drift.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
           "guarded": false,
@@ -184,20 +184,20 @@
     "detect-disk-cleanup-needed.ps1": {
       "path": "scripts/remediation/disk-cleanup/detect-disk-cleanup-needed.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
           "guarded": false,
@@ -229,20 +229,20 @@
     "remediate-disk-cleanup.ps1": {
       "path": "scripts/remediation/disk-cleanup/remediate-disk-cleanup.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
           "guarded": false,
@@ -274,20 +274,20 @@
     "detect-reboot-pending.ps1": {
       "path": "scripts/remediation/reboot-pending/detect-reboot-pending.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
           "guarded": false,
@@ -319,20 +319,20 @@
     "remediate-reboot-pending.ps1": {
       "path": "scripts/remediation/reboot-pending/remediate-reboot-pending.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
           "guarded": false,
@@ -364,20 +364,20 @@
     "detect-onedrive-kfm-not-configured.ps1": {
       "path": "scripts/remediation/onedrive-kfm/detect-onedrive-kfm-not-configured.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
           "guarded": false,
@@ -409,20 +409,20 @@
     "remediate-onedrive-kfm.ps1": {
       "path": "scripts/remediation/onedrive-kfm/remediate-onedrive-kfm.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
           "guarded": false,
@@ -454,20 +454,20 @@
     "detect-winget-updates-available.ps1": {
       "path": "scripts/remediation/winget-app-updates/detect-winget-updates-available.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
           "guarded": false,
@@ -499,20 +499,20 @@
     "remediate-winget-updates.ps1": {
       "path": "scripts/remediation/winget-app-updates/remediate-winget-updates.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
           "guarded": false,
@@ -544,24 +544,24 @@
     "add-devices-to-groups-from-csv.ps1": {
       "path": "scripts/devices/add-devices-to-groups-from-csv.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 273,
@@ -600,24 +600,24 @@
     "cleanup-autopilot-devices.ps1": {
       "path": "scripts/devices/cleanup-autopilot-devices.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 185,
@@ -658,24 +658,24 @@
     "cleanup-duplicate-device-records.ps1": {
       "path": "scripts/devices/cleanup-duplicate-device-records.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 153,
@@ -709,24 +709,24 @@
     "create-app-based-groups.ps1": {
       "path": "scripts/devices/create-app-based-groups.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 173,
@@ -760,24 +760,24 @@
     "fix-primary-user-assignment.ps1": {
       "path": "scripts/devices/fix-primary-user-assignment.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 142,
@@ -811,24 +811,24 @@
     "get-devices-by-scopetag.ps1": {
       "path": "scripts/devices/get-devices-by-scopetag.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 191,
@@ -864,24 +864,24 @@
     "get-outdated-ios-devices-report.ps1": {
       "path": "scripts/devices/get-outdated-ios-devices-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 127,
@@ -915,24 +915,24 @@
     "get-stale-devices.ps1": {
       "path": "scripts/devices/get-stale-devices.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 182,
@@ -968,24 +968,24 @@
     "get-windows11-readiness-report.ps1": {
       "path": "scripts/devices/get-windows11-readiness-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 141,
@@ -1019,24 +1019,24 @@
     "rename-devices-from-csv.ps1": {
       "path": "scripts/devices/rename-devices-from-csv.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 154,
@@ -1070,24 +1070,24 @@
     "collect-device-diagnostics.ps1": {
       "path": "scripts/diagnostics/collect-device-diagnostics.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 162,
@@ -1122,24 +1122,24 @@
     "get-device-checkin-health.ps1": {
       "path": "scripts/diagnostics/get-device-checkin-health.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 146,
@@ -1173,24 +1173,24 @@
     "get-enrollment-failure-report.ps1": {
       "path": "scripts/diagnostics/get-enrollment-failure-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 145,
@@ -1224,24 +1224,24 @@
     "restart-devices.ps1": {
       "path": "scripts/operational/restart-devices.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 201,
@@ -1282,24 +1282,24 @@
     "sync-devices.ps1": {
       "path": "scripts/operational/sync-devices.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 207,
@@ -1335,24 +1335,24 @@
     "wipe-devices.ps1": {
       "path": "scripts/operational/wipe-devices.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 212,
@@ -1393,24 +1393,24 @@
     "cleanup-orphaned-apps.ps1": {
       "path": "scripts/apps/cleanup-orphaned-apps.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 146,
@@ -1444,24 +1444,24 @@
     "get-app-assignment-conflicts.ps1": {
       "path": "scripts/apps/get-app-assignment-conflicts.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 134,
@@ -1495,24 +1495,24 @@
     "get-app-installation-status-report.ps1": {
       "path": "scripts/apps/get-app-installation-status-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 179,
@@ -1548,24 +1548,24 @@
     "get-application-inventory-report.ps1": {
       "path": "scripts/apps/get-application-inventory-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 177,
@@ -1601,24 +1601,24 @@
     "get-duplicate-applications.ps1": {
       "path": "scripts/apps/get-duplicate-applications.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 135,
@@ -1654,24 +1654,24 @@
     "get-vpp-license-report.ps1": {
       "path": "scripts/apps/get-vpp-license-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 145,
@@ -1705,24 +1705,24 @@
     "backup-bitlocker-keys-to-keyvault.ps1": {
       "path": "scripts/security/backup-bitlocker-keys-to-keyvault.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 171,
@@ -1757,24 +1757,24 @@
     "get-compliance-policy-coverage.ps1": {
       "path": "scripts/security/get-compliance-policy-coverage.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 135,
@@ -1808,24 +1808,24 @@
     "get-defender-status-report.ps1": {
       "path": "scripts/security/get-defender-status-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 141,
@@ -1859,24 +1859,24 @@
     "get-firewall-and-asr-status.ps1": {
       "path": "scripts/security/get-firewall-and-asr-status.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 135,
@@ -1910,24 +1910,24 @@
     "get-intune-role-assignments.ps1": {
       "path": "scripts/security/get-intune-role-assignments.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 141,
@@ -1961,24 +1961,24 @@
     "get-windows-laps-audit.ps1": {
       "path": "scripts/security/get-windows-laps-audit.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 139,
@@ -2012,24 +2012,24 @@
     "rotate-bitlocker-keys.ps1": {
       "path": "scripts/security/rotate-bitlocker-keys.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 168,
@@ -2070,24 +2070,24 @@
     "rotate-macos-laps-passwords.ps1": {
       "path": "scripts/security/rotate-macos-laps-passwords.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 187,
@@ -2128,24 +2128,24 @@
     "backup-intune-configuration.ps1": {
       "path": "scripts/configuration/backup-intune-configuration.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 147,
@@ -2180,24 +2180,24 @@
     "get-assignment-filter-audit.ps1": {
       "path": "scripts/configuration/get-assignment-filter-audit.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 136,
@@ -2231,24 +2231,24 @@
     "get-assignment-matrix-report.ps1": {
       "path": "scripts/configuration/get-assignment-matrix-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 148,
@@ -2282,24 +2282,24 @@
     "get-group-assignments.ps1": {
       "path": "scripts/configuration/get-group-assignments.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 160,
@@ -2333,24 +2333,24 @@
     "get-policy-drift-report.ps1": {
       "path": "scripts/configuration/get-policy-drift-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 142,
@@ -2385,24 +2385,24 @@
     "restore-intune-configuration.ps1": {
       "path": "scripts/configuration/restore-intune-configuration.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 153,
@@ -2437,24 +2437,24 @@
     "check-apple-token-validity.ps1": {
       "path": "scripts/monitoring/check-apple-token-validity.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 179,
@@ -2490,24 +2490,24 @@
     "check-bitlocker-keys.ps1": {
       "path": "scripts/monitoring/check-bitlocker-keys.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 172,
@@ -2543,24 +2543,24 @@
     "check-certificate-profile-expiry.ps1": {
       "path": "scripts/monitoring/check-certificate-profile-expiry.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 138,
@@ -2594,24 +2594,24 @@
     "check-connector-health.ps1": {
       "path": "scripts/monitoring/check-connector-health.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 138,
@@ -2645,24 +2645,24 @@
     "check-filevault-keys.ps1": {
       "path": "scripts/monitoring/check-filevault-keys.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 172,
@@ -2698,24 +2698,24 @@
     "check-policy-changes.ps1": {
       "path": "scripts/monitoring/check-policy-changes.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 182,
@@ -2751,24 +2751,24 @@
     "check-unassigned-policies.ps1": {
       "path": "scripts/monitoring/check-unassigned-policies.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 167,
@@ -2804,24 +2804,24 @@
     "get-endpoint-analytics-report.ps1": {
       "path": "scripts/monitoring/get-endpoint-analytics-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 187,
@@ -2855,24 +2855,24 @@
     "get-intune-audit-logs.ps1": {
       "path": "scripts/monitoring/get-intune-audit-logs.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 177,
@@ -2906,24 +2906,24 @@
     "get-windows-update-compliance-report.ps1": {
       "path": "scripts/monitoring/get-windows-update-compliance-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 137,
@@ -2957,24 +2957,24 @@
     "app-deployment-failure-alert.ps1": {
       "path": "scripts/notification/app-deployment-failure-alert.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 150,
@@ -3008,24 +3008,24 @@
     "apple-token-expiration-alert.ps1": {
       "path": "scripts/notification/apple-token-expiration-alert.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 143,
@@ -3059,24 +3059,24 @@
     "device-compliance-drift-alert.ps1": {
       "path": "scripts/notification/device-compliance-drift-alert.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 144,
@@ -3110,24 +3110,24 @@
     "license-threshold-alert.ps1": {
       "path": "scripts/notification/license-threshold-alert.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 173,
@@ -3161,24 +3161,24 @@
     "maa-pending-requests-monitor.ps1": {
       "path": "scripts/notification/maa-pending-requests-monitor.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 206,
@@ -3212,24 +3212,24 @@
     "new-device-enrollment-digest.ps1": {
       "path": "scripts/notification/new-device-enrollment-digest.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 168,
@@ -3263,24 +3263,24 @@
     "stale-device-cleanup-alert.ps1": {
       "path": "scripts/notification/stale-device-cleanup-alert.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 144,
@@ -3314,24 +3314,24 @@
     "windows-update-failure-alert.ps1": {
       "path": "scripts/notification/windows-update-failure-alert.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 168,
@@ -3365,24 +3365,24 @@
     "get-device-compliance-report.ps1": {
       "path": "scripts/compliance/get-device-compliance-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 157,
@@ -3418,24 +3418,24 @@
     "get-maa-compliance-report.ps1": {
       "path": "scripts/compliance/get-maa-compliance-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 164,
@@ -3469,24 +3469,24 @@
     "get-noncompliant-devices-with-reasons.ps1": {
       "path": "scripts/compliance/get-noncompliant-devices-with-reasons.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "parse": {
-          "errors": [],
-          "status": "pass"
+          "status": "pass",
+          "errors": []
         },
         "lint": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         },
         "metadata": {
-          "missing": [],
-          "status": "pass"
+          "status": "pass",
+          "missing": []
         },
         "runbookReady": {
-          "guarded": true,
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
           "findings": [
             {
               "line": 165,
@@ -3522,11 +3522,11 @@
     "check-applecare-warranty-status.sh": {
       "path": "scripts/monitoring/check-applecare-warranty-status.sh",
       "type": "Shell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "shellcheck": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         }
       },
@@ -3535,11 +3535,11 @@
     "check-available-msupdate-updates.sh": {
       "path": "scripts/monitoring/check-available-msupdate-updates.sh",
       "type": "Shell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "shellcheck": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         }
       },
@@ -3548,11 +3548,11 @@
     "check-msupdate-status.sh": {
       "path": "scripts/monitoring/check-msupdate-status.sh",
       "type": "Shell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "shellcheck": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         }
       },
@@ -3561,11 +3561,11 @@
     "check-network-requirements.sh": {
       "path": "scripts/monitoring/check-network-requirements.sh",
       "type": "Shell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "shellcheck": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         }
       },
@@ -3574,11 +3574,11 @@
     "check-xprotect-status.sh": {
       "path": "scripts/monitoring/check-xprotect-status.sh",
       "type": "Shell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "shellcheck": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         }
       },
@@ -3587,11 +3587,11 @@
     "last-reboot.sh": {
       "path": "scripts/monitoring/last-reboot.sh",
       "type": "Shell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "shellcheck": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         }
       },
@@ -3600,11 +3600,11 @@
     "local-admins.sh": {
       "path": "scripts/monitoring/local-admins.sh",
       "type": "Shell",
-      "lastTested": "2026-12-14T16:31:57Z",
+      "lastTested": "2026-12-15T20:57:03Z",
       "tests": {
         "shellcheck": {
-          "issues": 0,
           "details": [],
+          "issues": 0,
           "status": "pass"
         }
       },
