@@ -3,10 +3,10 @@
   "contentVersion": "2.0.0.0",
   "parameters": {
     "automationAccountName": {
-      "type": "string",
       "metadata": {
         "description": "Name of an existing Azure Automation account, or the name to create when createAutomationAccount is true."
-      }
+      },
+      "type": "string"
     },
     "createAutomationAccount": {
       "defaultValue": false,
@@ -63,24 +63,55 @@
   },
   "resources": [
     {
-      "type": "Microsoft.Automation/automationAccounts",
+      "apiVersion": "2024-10-23",
+      "condition": "[parameters('createAutomationAccount')]",
       "properties": {
         "sku": {
           "name": "Basic"
         }
       },
+      "location": "[parameters('newAutomationAccountLocation')]",
+      "type": "Microsoft.Automation/automationAccounts",
       "identity": {
         "type": "SystemAssigned"
       },
-      "apiVersion": "2024-10-23",
-      "condition": "[parameters('createAutomationAccount')]",
-      "location": "[parameters('newAutomationAccountLocation')]",
       "name": "[parameters('automationAccountName')]"
     },
     {
-      "apiVersion": "2025-04-01",
       "type": "Microsoft.Resources/deployments",
+      "apiVersion": "2025-04-01",
+      "name": "configureRunbook",
+      "dependsOn": [
+        "[resourceId('Microsoft.Automation/automationAccounts', parameters('automationAccountName'))]"
+      ],
       "properties": {
+        "parameters": {
+          "runbookDescription": {
+            "value": "[parameters('runbookDescription')]"
+          },
+          "accountLocation": {
+            "value": "[if(parameters('createAutomationAccount'), parameters('newAutomationAccountLocation'), reference(resourceId('Microsoft.Automation/automationAccounts', parameters('automationAccountName')), '2024-10-23', 'Full').location)]"
+          },
+          "automationAccountName": {
+            "value": "[parameters('automationAccountName')]"
+          },
+          "graphAuthenticationModuleVersion": {
+            "value": "[parameters('graphAuthenticationModuleVersion')]"
+          },
+          "createRuntimeEnvironment": {
+            "value": "[parameters('createRuntimeEnvironment')]"
+          },
+          "runtimeEnvironmentName": {
+            "value": "[parameters('runtimeEnvironmentName')]"
+          },
+          "runbookName": {
+            "value": "[parameters('runbookName')]"
+          }
+        },
+        "expressionEvaluationOptions": {
+          "scope": "inner"
+        },
+        "mode": "Incremental",
         "template": {
           "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
           "contentVersion": "1.0.0.0",
@@ -112,92 +143,61 @@
           },
           "resources": [
             {
-              "type": "Microsoft.Automation/automationAccounts/runtimeEnvironments",
+              "apiVersion": "2024-10-23",
+              "condition": "[parameters('createRuntimeEnvironment')]",
               "properties": {
-                "description": "IntuneAutomation PowerShell 7.4 runtime",
-                "defaultPackages": {
-                  "Az": "12.3.0"
-                },
                 "runtime": {
                   "language": "PowerShell",
                   "version": "7.4"
-                }
+                },
+                "defaultPackages": {
+                  "Az": "12.3.0"
+                },
+                "description": "IntuneAutomation PowerShell 7.4 runtime"
               },
-              "apiVersion": "2024-10-23",
-              "condition": "[parameters('createRuntimeEnvironment')]",
               "location": "[parameters('accountLocation')]",
+              "type": "Microsoft.Automation/automationAccounts/runtimeEnvironments",
               "name": "[format('{0}/{1}', parameters('automationAccountName'), parameters('runtimeEnvironmentName'))]"
             },
             {
+              "apiVersion": "2024-10-23",
+              "condition": "[parameters('createRuntimeEnvironment')]",
+              "properties": {
+                "contentLink": {
+                  "version": "[parameters('graphAuthenticationModuleVersion')]",
+                  "uri": "[variables('graphAuthenticationPackageUri')]"
+                }
+              },
+              "location": "[parameters('accountLocation')]",
               "type": "Microsoft.Automation/automationAccounts/runtimeEnvironments/packages",
               "dependsOn": [
                 "[resourceId('Microsoft.Automation/automationAccounts/runtimeEnvironments', parameters('automationAccountName'), parameters('runtimeEnvironmentName'))]"
               ],
-              "properties": {
-                "contentLink": {
-                  "uri": "[variables('graphAuthenticationPackageUri')]",
-                  "version": "[parameters('graphAuthenticationModuleVersion')]"
-                }
-              },
-              "apiVersion": "2024-10-23",
-              "condition": "[parameters('createRuntimeEnvironment')]",
-              "location": "[parameters('accountLocation')]",
               "name": "[format('{0}/{1}/Microsoft.Graph.Authentication', parameters('automationAccountName'), parameters('runtimeEnvironmentName'))]"
             },
             {
               "apiVersion": "2024-10-23",
+              "properties": {
+                "runbookType": "PowerShell",
+                "description": "[parameters('runbookDescription')]",
+                "logProgress": false,
+                "runtimeEnvironment": "[parameters('runtimeEnvironmentName')]",
+                "logVerbose": false,
+                "publishContentLink": {
+                  "uri": "https://raw.githubusercontent.com/dtewales/IntuneAutomation/main/scripts/monitoring/check-apple-token-validity.ps1"
+                }
+              },
+              "location": "[parameters('accountLocation')]",
+              "type": "Microsoft.Automation/automationAccounts/runbooks",
               "dependsOn": [
                 "[resourceId('Microsoft.Automation/automationAccounts/runtimeEnvironments', parameters('automationAccountName'), parameters('runtimeEnvironmentName'))]",
                 "[resourceId('Microsoft.Automation/automationAccounts/runtimeEnvironments/packages', parameters('automationAccountName'), parameters('runtimeEnvironmentName'), 'Microsoft.Graph.Authentication')]"
               ],
-              "location": "[parameters('accountLocation')]",
-              "type": "Microsoft.Automation/automationAccounts/runbooks",
-              "properties": {
-                "logVerbose": false,
-                "logProgress": false,
-                "runbookType": "PowerShell",
-                "publishContentLink": {
-                  "uri": "https://raw.githubusercontent.com/dtewales/IntuneAutomation/main/scripts/monitoring/check-apple-token-validity.ps1"
-                },
-                "runtimeEnvironment": "[parameters('runtimeEnvironmentName')]",
-                "description": "[parameters('runbookDescription')]"
-              },
               "name": "[format('{0}/{1}', parameters('automationAccountName'), parameters('runbookName'))]"
             }
           ]
-        },
-        "mode": "Incremental",
-        "expressionEvaluationOptions": {
-          "scope": "inner"
-        },
-        "parameters": {
-          "graphAuthenticationModuleVersion": {
-            "value": "[parameters('graphAuthenticationModuleVersion')]"
-          },
-          "runbookName": {
-            "value": "[parameters('runbookName')]"
-          },
-          "accountLocation": {
-            "value": "[if(parameters('createAutomationAccount'), parameters('newAutomationAccountLocation'), reference(resourceId('Microsoft.Automation/automationAccounts', parameters('automationAccountName')), '2024-10-23', 'Full').location)]"
-          },
-          "runbookDescription": {
-            "value": "[parameters('runbookDescription')]"
-          },
-          "createRuntimeEnvironment": {
-            "value": "[parameters('createRuntimeEnvironment')]"
-          },
-          "automationAccountName": {
-            "value": "[parameters('automationAccountName')]"
-          },
-          "runtimeEnvironmentName": {
-            "value": "[parameters('runtimeEnvironmentName')]"
-          }
         }
-      },
-      "dependsOn": [
-        "[resourceId('Microsoft.Automation/automationAccounts', parameters('automationAccountName'))]"
-      ],
-      "name": "configureRunbook"
+      }
     }
   ],
   "outputs": {
